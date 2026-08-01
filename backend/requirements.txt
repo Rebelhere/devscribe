@@ -4,3 +4,4 @@ uvicorn[standard]
 langchain-huggingface
 langchain-pinecone
 langchain-openai
+sentence-transformers
