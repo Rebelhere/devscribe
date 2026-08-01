@@ -1,0 +1,6 @@
+python-dotenv
+fastapi
+uvicorn[standard]
+langchain-huggingface
+langchain-pinecone
+langchain-openai
