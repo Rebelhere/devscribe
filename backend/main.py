@@ -62,7 +62,7 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:5173",
-        "https://devscribe.vercel.app",
+        "https://devscribe-one.vercel.app/",
     ],
     allow_credentials=True,
     allow_methods=["*"],
