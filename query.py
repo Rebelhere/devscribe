@@ -4,8 +4,10 @@ warnings.filterwarnings("ignore", category=UserWarning)
 warnings.filterwarnings("ignore", category=DeprecationWarning)
 
 # Set API Keys
-PINECONE_KEY = os.environ.get("PINECONE_API_KEY", "pcsk_5zoWba_53o6awJncpFcPRtRjNH7zseSfjqyCCqRKXkzw4vLWMZukJKX9Doke7wVVn6ULzw")
-OPENROUTER_KEY = os.environ.get("OPENROUTER_API_KEY", "YOUR_OPENROUTER_API_KEY_HERE")
+PINECONE_KEY = os.environ.get("PINECONE_API_KEY")
+if not PINECONE_KEY:
+    raise RuntimeError("Set PINECONE_API_KEY in your environment (see backend/.env.example).")
+OPENROUTER_KEY = os.environ.get("OPENROUTER_API_KEY", "")
 
 os.environ["PINECONE_API_KEY"] = PINECONE_KEY
 
